@@ -1,0 +1,8 @@
+# Advent of Code asks that puzzle inputs not be published
+data.txt
+input*.txt
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
